@@ -1,0 +1,628 @@
+[
+  {
+    "id": "ballMatch",
+    "name": {
+      "en": "Ball Match",
+      "zh": "彩球消消乐"
+    },
+    "description": {
+      "en": "Connect the same colored balls and eliminate them!",
+      "zh": "连接相同颜色的球球，并消灭它们"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/qiuqiuclean/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "BinaryTetris",
+    "name": {
+      "en": "Binary Tetris",
+      "zh": "二进制俄罗斯方块"
+    },
+    "description": {
+      "en": "A Binary Tetris game. Play against the computer and try to win! It's a headache for ordinary users, and a tear for developers! Tips: Don't play it during the day!",
+      "zh": "一款二进制俄罗斯方块游戏，，普通用户看了头疼，开发者看了流泪！温馨提示：不要在白天玩它"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/BinaryTetris/index.html",
+    "isMobile": false,
+    "aspectRatio": "16:9",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "FlappyBird",
+    "name": {
+      "en": "Flappy Bird",
+      "zh": "像素鸟"
+    },
+    "description": {
+      "en": "The classic Flappy Bird game! Control the bird to fly through the pipes without hitting the walls.",
+      "zh": "经典像素鸟游戏！控制小鸟飞过管道，但不要撞到墙壁。"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/FlappyBird/index.html",
+    "isMobile": true,
+    "aspectRatio": "2:3",
+    "tags": ["casual", "classic"]
+  },
+  {
+    "id": "InfiniteFruitSlicer",
+    "name": {
+      "en": "Infinite Fruit Slicer",
+      "zh": "无尽切水果"
+    },
+    "description": {
+      "en": "Slice the falling fruits to score points in this endless arcade game.",
+      "zh": "切下落的水果以得分，这是一个无尽的街机游戏。"
+    },
+    "needRotate": true,
+    "gameUrl": "/game/InfiniteFruitSlicer/index.html",
+    "isMobile": true,
+    "aspectRatio": "16:9",
+    "tags": ["fruit", "casual"]
+  },
+  {
+    "id": "SimonSays",
+    "name": {
+      "zh": "西蒙说",
+      "en": "Simon Says"
+    },
+    "description": {
+      "zh": "西蒙说，跟随指示，避免错误",
+      "en": "Simon Says, follow the instructions, avoid mistakes"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/SimonSays/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["puzzle", "casual", "simon says online game free"]
+  },
+  {
+    "id": "Astray",
+    "name":{
+      "zh": "迷途",
+      "en": "Astray"
+    },
+    "description": {
+      "zh": "球球迷路了帮助它在迷宫寻找出口",
+      "en": "The ball got lost, help it find the exit in the maze"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/Astray/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id":"towerBulld",
+    "name": {
+      "zh": "盖楼吧",
+      "en": "Tower Bulld"
+    },
+    "description": {
+      "zh": "盖楼吧，建造高楼大厦，在吊着摇晃的时候，寻找合适的时机，构建更高层的高楼",
+      "en": "Tower Bulld, build higher floors while the tower is swaying"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/TowerBulld/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "RunWithMe",
+    "name": {
+      "zh": "奔跑吧小仙女",
+      "en": "Run with Me"
+    },
+    "description": {
+      "zh": "奔跑吧小仙女，躲避障碍物，收集金币，到达终点！",
+      "en": "Run with Me, dodge obstacles, collect coins, reach the end!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/RunWithMe/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["running", "casual"]
+  },
+  {
+    "id": "RunWithGiant",
+    "name": {
+      "zh": "奔跑吧巨人",
+      "en": "Run with Giant"
+    },
+    "description": {
+      "zh": "奔跑吧巨人，躲避障碍物，收集金币，到达终点！",
+      "en": "Run with Giant, dodge obstacles, collect coins, reach the end!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/RunWithGiant/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["running", "casual"]
+  },
+  {
+    "id": "MatchMatch",
+    "name": {
+      "zh": "连连消消乐",
+      "en": "Match Match"
+    },
+    "description": {
+      "zh": "连连消消乐，消除相同的糕点，赚取最高分",
+      "en": "Match Match, match the same blocks, earn the highest score!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/MatchMatch/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "GetOnTheBus",
+    "name": {
+      "zh": "快上车",
+      "en": "Get on the Bus"
+    },
+    "description": {
+      "zh": "快上车，躲避障碍物，到达终点！",
+      "en": "Get on the Bus, dodge obstacles, reach the end!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/GetOnTheBus/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["running", "casual"]
+  },
+  {
+    "id": "Chess",
+    "name": {
+      "zh": "国际象棋",
+      "en": "Chess"
+    },
+    "description": {
+      "zh": "国际象棋，与电脑对战，尝试获胜！",
+      "en": "Chess, play against the computer, try to win!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/chess/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["strategy", "casual"]
+  },
+  {
+    "id": "algeEscapade",
+    "name": {
+      "zh": "极限逃脱",
+      "en": "Alge Escapade"
+    },
+    "description": {
+      "zh": "极限逃脱，解决问题",
+      "en": "Alge Escapade, solve problems"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/algeEscapade/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "CaptainRogers",
+    "name": {
+      "zh": "拯救罗杰斯船长",
+      "en": "Captain Rogers"
+    },
+    "description": {
+      "zh": "拯救罗杰斯船长，击败敌人！",
+      "en": "Captain Rogers, save the captain!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/CaptainRogers/index.html",
+    "isMobile": false,
+    "aspectRatio": "3:2",
+    "tags": ["adventure", "casual"]
+  },
+  {
+    "id": "Tetris",
+    "name": {
+      "zh": "俄罗斯方块",
+      "en": "Tetris"
+    },
+    "description": {
+      "zh": "俄罗斯方块，消除相同的方块，赚取最高分",
+      "en": "Tetris, match the same blocks, earn the highest score!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/Tetris/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "marbleSoccer",
+    "name": {
+      "zh": "弹球",
+      "en": "Marble Soccer"
+    },
+    "description": {
+      "zh": "弹球,桌球,赚取最高分",
+      "en": "Marble Soccer, table tennis, earn the highest score!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/marbleSoccer/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["sports", "casual"]
+  },
+  {
+    "id": "snake",
+    "name": {
+      "zh": "贪食蛇",
+      "en": "Snake"
+    },
+    "description": {
+      "zh": "贪食蛇，吃食物，赚取最高分",
+      "en": "Snake, eat food, earn the highest score!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/snake/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["snake", "casual"]
+  },
+  {
+    "id": "polybranch",
+    "name": {
+      "zh": "飞跃隧道",
+      "en": "Poly branch"
+    },
+    "description": {
+      "zh": "当你飞过隧道时，避开从墙壁上伸出的树枝。躲避树枝一开始似乎很容易，但是当你接近终端速度时，你能坚持多久？",
+      "en": "Poly branch, avoid tree branches, earn the highest score!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/polybranch/index.html",
+    "isMobile": false,
+    "aspectRatio": "1:1",
+    "tags": ["running", "casual"]
+  },
+  {
+    "id": "futureRacing",
+    "name": {
+      "zh": "未来赛车",
+      "en": "Future Racing"
+    },
+    "description": {
+      "zh": "未来赛车，未来风格赛车游戏",
+      "en": "Future Racing, future style racing game!"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/futureRacing/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["racing", "casual"]
+  },
+  {
+    "id": "superMario",
+    "name": {
+      "zh": "超级马里奥",
+      "en": "Super Mario"
+    },
+    "description": {
+      "zh": "超级马里奥，跳跃，赚取最高分",
+      "en": "Super Mario, jump, earn the highest score!"
+    },
+    "needRotate": true,
+    "gameUrl": "/game/superMario/main.html",
+    "isMobile": true,
+    "aspectRatio": "4:3",
+    "tags": ["platform", "casual"]
+  },
+  {
+    "id": "CrazyFight",
+    "name": {
+      "en": "Crazy Fight",
+      "zh": "疯狂打群架"
+    },
+    "description": {
+      "en": "A crazy fight game. Fight against the computer and try to win!",
+      "zh": "一款疯狂打群架的游戏。与电脑对战并尝试获胜！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/CrazyFight/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["fighting", "casual"]
+  },
+  {
+    "id": "CrazyPushCoin",
+    "name": {
+      "en": "Crazy Push Coin",
+      "zh": "疯狂推金币"
+    },
+    "description": {
+      "en": "A crazy push coin game. Push the coin to the end and try to win!",
+      "zh": "一款疯狂推金币的游戏。推金币到终点并尝试获胜！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/CrazyPushCoin/index.html",
+    "isMobile": false,
+    "aspectRatio": "9:16",
+    "tags": ["push", "casual"]
+  },
+  {
+    "id": "couch2048",
+    "name": {
+      "en": "couch 2048",
+      "zh": "沙发2048"
+    },
+    "description": {
+      "en": "A couch 2048 game. Combine bigger numbers!",
+      "zh": "一款沙发2048的游戏，合成更大的数字吧！"
+    },
+    "needRotate": true,
+    "gameUrl": "/game/couch2048/index.html",
+    "isMobile": true,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "infectors",
+    "name": {
+      "en": "infectors",
+      "zh": "拯救感染者(推箱子)"
+    },
+    "description": {
+      "en": "A infectors game. Perfectly reproduce the game experience of the infectors game",
+      "zh": "一款拯救感染者(推箱子)的游戏，完美移植infectors游戏"
+    },
+    "needRotate": true,
+    "gameUrl": "/game/infectors/index.html",
+    "isMobile": true,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "LostBeneathTheSurface",
+    "name": {
+      "en": "Lost Beneath The Surface",
+      "zh": "迷失在海底"
+    },
+    "description": {
+      "en": "A Lost Beneath The Surface game. Help the firefly escape from the maze!",
+      "zh": "迷宫游戏，操控萤火虫帮助它逃出生天！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/LostBeneathTheSurface/index.html",
+    "isMobile": true,
+    "aspectRatio": "1:1",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "Emberwind",
+    "name": {
+      "en": "Emberwind",
+      "zh": "烈焰狂风"
+    },
+    "description": {
+      "en": "A Emberwind game. Perfectly reproduce the game experience of the Emberwind game",
+      "zh": "一款烈焰狂风的游戏，完美移植Emberwind游戏"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/Emberwind/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "DuckHunt",
+    "name": {
+      "en": "Duck Hunt",
+      "zh": "打鸭子(FC移植)"
+    },
+    "description": {
+      "en": "A Duck Hunt game. Perfectly reproduce the game experience of the FC version",
+      "zh": "一款打鸭子的游戏，完美还原FC版本游戏体验"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/duckhunt/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "hextris",
+    "name": {
+      "en": "hextris",
+      "zh": "六边形俄罗斯方块"
+    },
+    "description": {
+      "en": "A hextris game. Combine bigger numbers!",
+      "zh": "一款六边形俄罗斯方块的游戏，合成更大的六边形吧！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/hextris/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "followMe",
+    "name": {
+      "en": "follow Me",
+      "zh": "跟着我的节奏"
+    },
+    "description": {
+      "en": "A follow me game. Follow the rhythm!",
+      "zh": "一款跟着我的节奏的游戏，跟着我的节奏！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/followMe/index.html",
+    "isMobile": false,
+    "aspectRatio": "9:16",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "pond",
+    "name": {
+      "en": "pond",
+      "zh": "池塘"
+    },
+    "description": {
+      "en": "A pond game. Eat smaller frogs to evolve!",
+      "zh": "一款池塘蝌蚪进化游戏，控制你的蝌蚪，吃掉比你小的蝌蚪以进化"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/pond/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "PushAndFork",
+    "name": {
+      "en": "Push And Fork",
+      "zh": "推和叉"
+    },
+    "description": {
+      "en": "A Push And Fork game. Push the box to the end!",
+      "zh": "一款推箱子游戏，将箱子推到终点！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/PushAndFork/index.html",
+    "isMobile": true,
+    "aspectRatio": "848:690",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "matchingPairs",
+    "name": {
+      "en": "Matching Pairs",
+      "zh": "匹配对对碰"
+    },
+    "description": {
+      "en": "A Matching Pairs game. Match the pairs to win!",
+      "zh": "一款匹配对对碰游戏，考验你的记忆力，找到相同的对对碰！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/matchingPairs/index.html",
+    "isMobile": true,
+    "aspectRatio": "9:16",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "swap",
+    "name": {
+      "en": "Swap Ball",
+      "zh": "交换球球"
+    },
+    "description": {
+      "en": "A Swap Ball game. Swap the balls to the end!",
+      "zh": "一款交换球球游戏，将球球交换到终点！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/swap/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:5",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "fiveInARow",
+    "name": {
+      "en": "Five in a Row",
+      "zh": "五子棋"
+    },
+    "description": {
+      "en": "A Five in a Row game. Five in a row!",
+      "zh": "一款五子棋游戏，五子棋！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/wuziqi/index.html",
+    "isMobile": false,
+    "aspectRatio": "3:2",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "homeGame",
+    "name": {
+      "en": "Home Game",
+      "zh": "逃离房间"
+    },
+    "description": {
+      "en": "A Home Game game. Escape the room!",
+      "zh": "一款逃离房间游戏，逃离房间！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/theHouseGame/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "sliding",
+    "name": {
+      "en": "Sliding Puzzle",
+      "zh": "滑动积木"
+    },
+    "description": {
+      "en": "A sliding puzzle game. Slide the blocks to the end!",
+      "zh": "一款滑动积木游戏，将积木排列整齐！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/sliding/index.html",
+    "isMobile": true,
+    "aspectRatio": "3:4",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "popWin",
+    "name": {
+      "en": "pop Win",
+      "zh": "飞镖扫雷"
+    },
+    "description": {
+      "en": "A popWin game. Hit the mines to win! Be careful not to hit the hidden mines!",
+      "zh": "一款飞镖扫雷游戏，小心不要击中隐藏的地雷！"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/popWin/index.html",
+    "isMobile": false,
+    "aspectRatio": "4:3",
+    "tags": ["puzzle", "casual"]
+  },
+  {
+    "id": "CrawlRun",
+    "name": {
+      "en": "Crawl Run",
+      "zh": "虫虫快跑"
+    },
+    "description": {
+      "en": "Classic crawl run game. Play against the computer and try to win!",
+      "zh": "经典虫虫快跑游戏。与电脑对战并尝试获胜！"
+    },
+    "needRotate": true,
+    "gameUrl": "/game/CrawlRun/index.html",
+    "isMobile": true,
+    "aspectRatio": "16:9",
+    "tags": ["run", "casual"]
+  },
+  {
+    "id": "logCal",
+    "name": {
+      "en": "log!Cal",
+      "zh": "管道传球"
+    },
+    "description": {
+      "en": "Classic log!Cal game. Play against the computer and try to win!",
+      "zh": "经典管道传球游戏,传球"
+    },
+    "needRotate": false,
+    "gameUrl": "/game/logCal/index.html",
+    "isMobile": false,
+    "aspectRatio": "72:49",
+    "tags": ["run", "casual"]
+  }
+]
+
+

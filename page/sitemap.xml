@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://ed9e.net/</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/?lang=zh" />
+  </url>
+
+  <!-- About Us -->
+  <url>
+    <loc>https://ed9e.net/about</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://ed9e.net/privacy-policy</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Terms of Service -->
+  <url>
+    <loc>https://ed9e.net/terms-of-service</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Game: Ball Match / 彩球消消乐 -->
+  <url>
+    <loc>https://ed9e.net/play/ballMatch</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/ballMatch" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/ballMatch?lang=zh" />
+  </url>
+
+  <!-- Game: Binary Tetris / 二进制俄罗斯方块 -->
+  <url>
+    <loc>https://ed9e.net/play/BinaryTetris</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/BinaryTetris" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/BinaryTetris?lang=zh" />
+  </url>
+
+  <!-- Game: Flappy Bird / 像素鸟 -->
+  <url>
+    <loc>https://ed9e.net/play/FlappyBird</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/FlappyBird" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/FlappyBird?lang=zh" />
+  </url>
+
+  <!-- Game: Infinite Fruit Slicer / 无尽切水果 -->
+  <url>
+    <loc>https://ed9e.net/play/InfiniteFruitSlicer</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/InfiniteFruitSlicer" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/InfiniteFruitSlicer?lang=zh" />
+  </url>
+
+  <!-- Game: Simon Says / 西蒙说 -->
+  <url>
+    <loc>https://ed9e.net/play/SimonSays</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/SimonSays" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/SimonSays?lang=zh" />
+  </url>
+
+  <!-- Game: Astray / 迷途 -->
+  <url>
+    <loc>https://ed9e.net/play/Astray</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/Astray" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/Astray?lang=zh" />
+  </url>
+
+  <!-- Game: Tower Bulld / 盖楼吧 -->
+  <url>
+    <loc>https://ed9e.net/play/towerBulld</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/towerBulld" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/towerBulld?lang=zh" />
+  </url>
+
+  <!-- Game: Run with Me / 奔跑吧小仙女 -->
+  <url>
+    <loc>https://ed9e.net/play/RunWithMe</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/RunWithMe" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/RunWithMe?lang=zh" />
+  </url>
+
+  <!-- Game: Run with Giant / 奔跑吧巨人 -->
+  <url>
+    <loc>https://ed9e.net/play/RunWithGiant</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/RunWithGiant" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/RunWithGiant?lang=zh" />
+  </url>
+
+  <!-- Game: Match Match / 连连消消乐 -->
+  <url>
+    <loc>https://ed9e.net/play/MatchMatch</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/MatchMatch" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/MatchMatch?lang=zh" />
+  </url>
+
+  <!-- Game: Get on the Bus / 快上车 -->
+  <url>
+    <loc>https://ed9e.net/play/GetOnTheBus</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/GetOnTheBus" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/GetOnTheBus?lang=zh" />
+  </url>
+
+  <!-- Game: Chess / 国际象棋 -->
+  <url>
+    <loc>https://ed9e.net/play/Chess</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/Chess" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/Chess?lang=zh" />
+  </url>
+
+  <!-- Game: Alge Escapade / 极限逃脱 -->
+  <url>
+    <loc>https://ed9e.net/play/algeEscapade</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/algeEscapade" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/algeEscapade?lang=zh" />
+  </url>
+
+  <!-- Game: Captain Rogers / 拯救罗杰斯船长 -->
+  <url>
+    <loc>https://ed9e.net/play/CaptainRogers</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/CaptainRogers" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/CaptainRogers?lang=zh" />
+  </url>
+
+  <!-- Game: Tetris / 俄罗斯方块 -->
+  <url>
+    <loc>https://ed9e.net/play/Tetris</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/Tetris" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/Tetris?lang=zh" />
+  </url>
+
+  <!-- Game: Marble Soccer / 弹球 -->
+  <url>
+    <loc>https://ed9e.net/play/marbleSoccer</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/marbleSoccer" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/marbleSoccer?lang=zh" />
+  </url>
+
+  <!-- Game: Snake / 贪食蛇 -->
+  <url>
+    <loc>https://ed9e.net/play/snake</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/snake" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/snake?lang=zh" />
+  </url>
+
+  <!-- Game: Poly branch / 飞跃隧道 -->
+  <url>
+    <loc>https://ed9e.net/play/polybranch</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/polybranch" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/polybranch?lang=zh" />
+  </url>
+
+  <!-- Game: Future Racing / 未来赛车 -->
+  <url>
+    <loc>https://ed9e.net/play/futureRacing</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/futureRacing" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/futureRacing?lang=zh" />
+  </url>
+
+  <!-- Game: Super Mario / 超级马里奥 -->
+  <url>
+    <loc>https://ed9e.net/play/superMario</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/superMario" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/superMario?lang=zh" />
+  </url>
+
+  <!-- Game: Crazy Fight / 疯狂打群架 -->
+  <url>
+    <loc>https://ed9e.net/play/CrazyFight</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/CrazyFight" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/CrazyFight?lang=zh" />
+  </url>
+
+  <!-- Game: Crazy Push Coin / 疯狂推金币 -->
+  <url>
+    <loc>https://ed9e.net/play/CrazyPushCoin</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/CrazyPushCoin" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/CrazyPushCoin?lang=zh" />
+  </url>
+
+  <!-- Game: couch 2048 / 沙发2048 -->
+  <url>
+    <loc>https://ed9e.net/play/couch2048</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/couch2048" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/couch2048?lang=zh" />
+  </url>
+
+  <!-- Game: infectors / 拯救感染者(推箱子) -->
+  <url>
+    <loc>https://ed9e.net/play/infectors</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/infectors" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/infectors?lang=zh" />
+  </url>
+
+  <!-- Game: Lost Beneath The Surface / 迷失在海底 -->
+  <url>
+    <loc>https://ed9e.net/play/LostBeneathTheSurface</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/LostBeneathTheSurface" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/LostBeneathTheSurface?lang=zh" />
+  </url>
+
+  <!-- Game: Emberwind / 烈焰狂风 -->
+  <url>
+    <loc>https://ed9e.net/play/Emberwind</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/Emberwind" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/Emberwind?lang=zh" />
+  </url>
+
+  <!-- Game: Duck Hunt / 打鸭子(FC移植) -->
+  <url>
+    <loc>https://ed9e.net/play/DuckHunt</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/DuckHunt" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/DuckHunt?lang=zh" />
+  </url>
+
+  <!-- Game: hextris / 六边形俄罗斯方块 -->
+  <url>
+    <loc>https://ed9e.net/play/hextris</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/hextris" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/hextris?lang=zh" />
+  </url>
+
+  <!-- Game: follow Me / 跟着我的节奏 -->
+  <url>
+    <loc>https://ed9e.net/play/followMe</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/followMe" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/followMe?lang=zh" />
+  </url>
+
+  <!-- Game: pond / 池塘 -->
+  <url>
+    <loc>https://ed9e.net/play/pond</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/pond" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/pond?lang=zh" />
+  </url>
+
+  <!-- Game: Push And Fork / 推和叉 -->
+  <url>
+    <loc>https://ed9e.net/play/PushAndFork</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/PushAndFork" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/PushAndFork?lang=zh" />
+  </url>
+
+  <!-- Game: Matching Pairs / 匹配对对碰 -->
+  <url>
+    <loc>https://ed9e.net/play/matchingPairs</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/matchingPairs" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/matchingPairs?lang=zh" />
+  </url>
+
+  <!-- Game: Swap Ball / 交换球球 -->
+  <url>
+    <loc>https://ed9e.net/play/swap</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/swap" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/swap?lang=zh" />
+  </url>
+
+  <!-- Game: Five in a Row / 五子棋 -->
+  <url>
+    <loc>https://ed9e.net/play/fiveInARow</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/fiveInARow" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/fiveInARow?lang=zh" />
+  </url>
+
+  <!-- Game: Home Game / 逃离房间 -->
+  <url>
+    <loc>https://ed9e.net/play/homeGame</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/homeGame" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/homeGame?lang=zh" />
+  </url>
+
+  <!-- Game: Sliding Puzzle / 滑动积木 -->
+  <url>
+    <loc>https://ed9e.net/play/sliding</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/sliding" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/sliding?lang=zh" />
+  </url>
+
+  <!-- Game: pop Win / 飞镖扫雷 -->
+  <url>
+    <loc>https://ed9e.net/play/popWin</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/popWin" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/popWin?lang=zh" />
+  </url>
+
+  <!-- Game: Crawl Run / 虫虫快跑 -->
+  <url>
+    <loc>https://ed9e.net/play/CrawlRun</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/CrawlRun" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/CrawlRun?lang=zh" />
+  </url>
+
+  <!-- Game: log!Cal / 管道传球 -->
+  <url>
+    <loc>https://ed9e.net/play/logCal</loc>
+    <lastmod>2025-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ed9e.net/play/logCal" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://ed9e.net/play/logCal?lang=zh" />
+  </url>
+
+</urlset>
